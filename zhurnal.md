@@ -930,3 +930,65 @@ ghjljkftv hf,jne kjrfkmyj? gjnjv pfuhe;ftv bpvtytybz yf ubn[f,? kflyj&#x20;
 В [стратегии запуска](launch_strategy.md) сопоставлены прямой пилот, привлечение через партнёров и самостоятельное подключение. Для первого запуска выбран прямой пилот H1 с проверкой на следующем заказе и предложением месячной подписки после подтверждения полезности. Описаны затраты и риски каналов, порядок проверки, действия при подтверждении и опровержении предположений, а также случай недостатка данных.
 
 Сверены [выводы исследования рынка](market/market_synthesis_step15.md), [цепочка создания ценности](market/value_chain_step8.md), [риски](risk_assumptions.md), ограничения первой версии и [финансовая модель](financial_model.md). Блоки 5 и 6 [One Page](one_page.md) обновлены. Две площадки предложены для проверки повторяемости внедрения. Число тестовых случаев, тариф и фактическую экономику предстоит определить отдельно.
+
+## 13 декабря 2026 — этап 3.3. Итоговая HTML-презентация
+
+### Фактический запрос пользователя
+
+```text
+## **3.3. Подготовьте итоговую презентацию**
+
+Теперь предстоит объединить результаты трёх этапов в целостный бизнес-кейс. Подготовьте итоговую презентацию в формате HTML с помощью ИИ.
+
+Используйте результаты исследования рынка, One Page и решения, принятые при технической и бизнесовой проработке. В основе презентации должен лежать сторителлинг — последовательная история, в которой каждый следующий вывод логически опирается на предыдущий.
+
+Аудитории должно быть понятно:
+
+- какую ситуацию на рынке и у пользователей вы исследовали;
+- какую продуктовую гипотезу выбрали и чем она обоснована;
+- какую ценность предлагает продукт;
+- каким будет его первый вариант;
+- как планируете реализовать продукт технически;
+- на какой экономической логике строится бизнес-кейс;
+- как предполагаете запускать продукт и какие риски учитываете.
+
+Эти вопросы помогут выстроить аргументацию, но не задают обязательную структуру или количество слайдов.
+
+ИИ можно использовать для поиска вариантов повествования, подготовки структуры, редактирования текста и создания HTML-презентации. При этом содержание, акценты и итоговые выводы определяет команда.
+
+Посмотрите на готовую презентацию глазами человека, который впервые знакомится с продуктом. Проверьте:
+
+- Понятна ли основная идея без дополнительных пояснений?
+- Достаточно ли конкретно сформулирована ценность?
+- Подкреплены ли существенные утверждения результатами исследования?
+- Нет ли расхождений с One Page и техническими материалами?
+- Понятно ли, почему команда приняла именно эти решения?
+
+Презентация должна не только показывать итоговые решения, но и объяснять основания для их выбора.
+
+#### **Результат**
+
+Итоговая HTML-презентация, представляющая связный бизнес-кейс продукта.
+
+#### **Что приложить**
+
+Лог промптов, использованных при подготовке презентации и создании HTML-версии.
+```
+
+### Промпт для иллюстраций
+
+Встроенный генератор изображений ImageGen создал четыре сцены на одном листе. Они встроены в HTML и иллюстрируют учебный пример.
+
+```text
+A single square photographic contact sheet of FOUR EQUAL SQUARE photographs in a precise 2 by 2 grid. Edge to edge. No margins, no gutters, no white space, no captions or typography. Editorial industrial photography for a presentation about a smartphone quality inspection assistant at a small furniture workshop. The visual story of inspecting a batch of beautifully crafted honey oak dining chairs with a gently curved wooden backrest and natural timber seat. Consistent moody deep forest green workshop, warm late afternoon side light through tall windows, cinematic tactile realism and fine grain, authentic craftsmanship. TOP LEFT photo, the hero: over the shoulder of an adult craftsman, focus on his hand holding a black smartphone vertically to photograph a finished oak chair in front of him. A real camera preview of the same chair on the phone. Phone and chair are the central subjects. TOP RIGHT photo: a high angle looking across neat rows of many identical honey oak chairs ready for shipment inside the same workshop, no people. BOTTOM LEFT photo: an extreme macro detail of the curved horizontal front edge of the wooden seat with one small but clearly visible fresh triangular chip in the wood at the very center of the image. Strong raking light shows the chip against the smooth amber wood grain. BOTTOM RIGHT photo: side view of the craftsman in his thirties in dark green workwear carefully comparing the chair's seat to a small wood sample by hand, face slightly in profile, natural candid moment. Keep the four images strictly separate, each fills its exact quadrant. No writing or graphic overlays, no logos or watermark.
+```
+
+### Результат и проверка
+
+[Презентация Quassist](presentation.html) состоит из 12 слайдов. Для показа скачайте HTML и откройте его в браузере. Стрелки переключают слайды, M открывает содержание, N показывает заметки и источники. Для показа подключение к интернету не требуется. Для перехода к внешним источникам оно понадобится.
+
+В основе рассказа — пятничная приёмка партии стульев из условия кейса. Выбор H1 и первой версии сверены с [One Page](one_page.md) и [исследованием рынка](market/market_synthesis_step15.md). Схема обработки соответствует [архитектуре](architecture.md) и [стеку](technology_stack.md). Условия платного перехода и основания для остановки взяты из [стратегии запуска](launch_strategy.md).
+
+На пятом слайде можно сравнить два состояния снимка. Это макет без обращения к модели. На девятом слайде можно изменить число мастерских и стоимость вызова. Исходный сценарий, переход от 13 к 14 мастерским, удвоение цены вызова и неположительный вклад проверены по формулам [финансовой модели](financial_model.md). Показатели условные, потребность и эффект предстоит проверить.
+
+Проверены все 12 слайдов в пяти размерах окна, переходы по клавиатуре и через оглавление, заметки, макет осмотра, пересчёт и печать по одному слайду на страницу.
